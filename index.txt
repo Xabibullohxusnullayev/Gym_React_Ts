@@ -1,0 +1,3 @@
+Initially, you start your apllication to following the rules of shadcn library. 
+Then you install any packages in your project.
+You change the file of the way, after that arrive important point of this project that you build your website wit UI pages

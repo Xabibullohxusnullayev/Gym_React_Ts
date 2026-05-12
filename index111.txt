@@ -1,0 +1,52 @@
+Validationdan boshlanadi bu mavzu chunki oldingilari oson:
+1) react hook form yuklanadi shadcn
+2) lib ichida validation.ts yoziladi
+login va register uchun validation yoziladi, va har birini o'zini fayliga shadcndan formalari qo'yiladi va ular import qilinadi
+3)va shadcn dan formlarni olib kelamiz - yozilgan tayyor shablon olib olishimiz kerak bo'ladi - ui formdan
+4) biza create qilingan o'zimizni formlarimizni moslashimiz kerak login va registerga
+
+We learn create own firebase store and we connect it to our project
+1) firebaseni create qilamiz o'zini saytidan 
+2) hamma rulesga follow qilib firebaseni yuklab olamiza chunki ishlatish uchun
+3) src ichiga firebase index papka/faylini ochib olamiza va bergan shablon kodini joylaymiza
+4)authentication sozlamalarini yasab olishimiz kerak bo'ladi firebaseda
+5) biza uni registerda ishlatamiz loading yozamiz, onSubmit bilan ishlaymiz
+6) login uchun ham huddi tepadagidek moslashtirib chiqamiz 
+7) alert qo'yamiz login va register pagelarga qo'yamiz va fillLoading ni qilib olishimiz
+ kerak bo'ladi va uni login registerlarga ulashimiz kerak buning uchun skeleton kerak bo'ladi skeleton ichiga loader tiqamiz tamom
+8) socialni yozamiza - u yerda ham loading kerak bo'ladi firebase kerak bo'ladi navigate va yana shunga o'xshash kutubxonalar bilan qilinadi
+ popup bilan qilinadi auth dan kelgan holatda then biza githubni ham shunday ulab olishimz kerak uning uchun 
+ github akkaunt bo'lishi kerak va settingsdan topasiz
+9)socialga endi giyhub provider bilan ishlimiza
+
+Auth provider - 
+bu darsimizda auth provider orqali foydalanuvhic ro'yxatdan 
+o'tdimi yoki yo'qmi shuni bilish uchun provider yozamizau bizani loyihamizni o'rab turadi.
+state managementdan foydalanamiz uning uchun zustand kerak bo'ladi
+1)Stores ichiga fayl ochamiz - state management bo'aldi bu
+2)provider ichiga yangi auth provider yozib olishimiz kerak bo'ladi - state managementimiz orqali quramiz buni. mainda buni ulab olamiz o'rab olamiz
+3) avatardan boshlimiz user ro'yxatdan o'tganini chiqarish uchun - user bo'lsa userboxga otib yuboradi - va uyog'ida userBox yoziladi
+4)Dropdown menudan keng foydalanamiz - oxirida logoutni ham yozib olamiz usha faylda va dashboard yozamiza appda route yozamiza va page papkasida faylini ochamiza va uni home pageda
+ishlatamiz logout va dashboardni shu yerda bitdi... alhamdulillah
+
+Firabse database
+1. Dashboard - dialog
+2. Validation
+3. Task form
+4. Firebase connect
+5. Adddoc
+6. Sonner - toasterni asosiy sahifaga qo'yish kere
+7. Login va registerda app.user qilish kere
+Props yozish kere onAdd yozish kere
+
+Update va delete
+1. Tanstackni yuklab olish - done
+2. Main.tsx ga provider yozib olish kerak - done
+3. Dashboardda query yozamiz - done
+4. Task service papkasi ochiladi va ichiga ma'lumotlar yoziladi - done
+5. Types papkasi ichida fayl - done
+6. Dashboardga filloading added by you - done
+7. Task item va propslar bilan ishlandi
+8. Error chiqazildi
+9. Dashboardda refetch funksiya
+10. Update va delete funksiyalari dashboardda
